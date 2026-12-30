@@ -30,7 +30,8 @@ Der Versuch bleibt lokal. Es werden nur Testdateien verwendet. Passwörter werde
 snap list nextcloud
 ```
 
-<p align="center"><img src="images/02-snap-list.png" alt="Ausgabe von snap list nextcloud" width="700"></p>
+<img width="875" height="111" alt="image" src="https://github.com/user-attachments/assets/90bf71b1-e67a-4591-89ff-96acdffc54de" />
+
 
 Auf dem Screenshot ist im Terminal (Benutzer `pooya`, Rechner `Pooya`) eine Zeile zu sehen:
 
@@ -45,8 +46,9 @@ Auf dem Screenshot ist im Terminal (Benutzer `pooya`, Rechner `Pooya`) eine Zeil
 ```bash
 snap services nextcloud
 ```
+<img width="645" height="631" alt="image" src="https://github.com/user-attachments/assets/168dffa6-fa37-4056-8fc1-4bc9f6769066" />
 
-<p align="center"><img src="images/03-snap-services.png" alt="Ausgabe von snap services nextcloud" width="700"></p>
+
 
 Auf dem Screenshot sind acht Dienste aufgelistet. Alle haben den Startup-Status `enabled`:
 
@@ -66,10 +68,12 @@ Falls `nextcloud.apache` nicht aktiv ist, startet dieser Befehl den Dienst:
 ```bash
 sudo snap start nextcloud.apache
 ```
+<img width="875" height="285" alt="image" src="https://github.com/user-attachments/assets/9058f4e3-e81b-4a3a-be78-96c89acfe9be" />
 
 ### Weboberfläche
 
-<p align="center"><img src="images/01-nextcloud-willkommen.png" alt="Willkommensdialog von Nextcloud" width="420"></p>
+![Uploading image.png…]()
+
 
 Der Screenshot zeigt den Willkommensdialog von Nextcloud im dunklen Design. Oben stehen das Nextcloud-Logo und die Überschrift „Eine Kollaborationsplattform, mit der du die Kontrolle behältst“. Darunter sind vier Punkte aufgelistet: Datenschutz, Produktivität, Interoperabilität und Gemeinschaft. Unten steht der Hinweis „Diese Nextcloud ist auf Version 35.0.4“. Zwei Schaltflächen sind sichtbar: „Was ist neu?“ und „Nextcloud auf all deinen Geräten“.
 
