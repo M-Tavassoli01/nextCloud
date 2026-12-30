@@ -1,6 +1,6 @@
 # Nextcloud: Freigaben und Berechtigungen
 
-Dokumentation eines Nextcloud-Einzelprojekts (HTL für Informatik). Nextcloud läuft als Snap auf Ubuntu 24.04 in WSL2 und wird lokal im Browser aufgerufen.
+Dokumentation eines Nextcloud-Einzelprojekts. Nextcloud läuft als Snap auf Ubuntu 24.04 in WSL2 und wird lokal im Browser aufgerufen.
 
 **Autor:** Mohammadreza Tavassoli
 
